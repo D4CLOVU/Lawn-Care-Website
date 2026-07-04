@@ -21,9 +21,9 @@
 export const CONTACT = {
   // Digits only (with country code, no spaces/dashes/parens) — used to build
   // the tap-to-call and tap-to-text links.
-  phoneRaw: "12105551234",
+  phoneRaw: "12109809212",
   // How the phone number is displayed on the page.
-  phoneDisplay: "(210) 555-1234",
+  phoneDisplay: "(210) 980-9212",
 };
 
 // ---------------------------------------------------------------------------
