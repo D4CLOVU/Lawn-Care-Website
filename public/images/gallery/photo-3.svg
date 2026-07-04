@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600" role="img" aria-labelledby="title3">
+  <title id="title3">Placeholder photo 3</title>
+  <defs>
+    <linearGradient id="g3" x1="0" y1="1" x2="1" y2="0">
+      <stop offset="0%" stop-color="#276b34"/>
+      <stop offset="100%" stop-color="#3d9a4d"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#g3)"/>
+  <g fill="#ffffff" fill-opacity="0.08">
+    <circle cx="120" cy="120" r="90"/>
+    <circle cx="700" cy="480" r="120"/>
+  </g>
+  <g transform="translate(400,250)" fill="#ffffff" fill-opacity="0.9">
+    <path d="M-45 40 C -45 0 -20 -40 0 -55 C 20 -40 45 0 45 40 C 45 65 25 80 0 80 C -25 80 -45 65 -45 40 Z" fill="#ffffff" fill-opacity="0.15"/>
+    <path d="M0 60 L0 -30 M0 -30 L-18 -12 M0 -10 L16 8" fill="none" stroke="#ffffff" stroke-opacity="0.55" stroke-width="4" stroke-linecap="round"/>
+  </g>
+  <text x="400" y="360" text-anchor="middle" font-family="Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">PHOTO 3</text>
+  <text x="400" y="400" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" fill="#ffffff" fill-opacity="0.85">Replace with a real photo</text>
+</svg>
