@@ -5,7 +5,7 @@ export function Services({ lang }: { lang: Lang }) {
   const t = TEXT[lang];
 
   return (
-    <section id="services" aria-label="Services" className="bg-white py-14 sm:py-20">
+    <section id="services" aria-label="Services" className="bg-white py-16 sm:py-24">
       <Container>
         <h2 className="text-center text-2xl font-extrabold text-green-950 sm:text-3xl">
           {t.servicesHeading}

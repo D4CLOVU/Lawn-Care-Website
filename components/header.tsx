@@ -13,7 +13,7 @@ export function Header({
   return (
     <header className="sticky top-0 z-50 border-b border-green-100 bg-white/95 backdrop-blur-sm">
       <div className="mx-auto flex max-w-5xl items-center justify-between gap-3 px-4 py-3">
-        <span className="text-lg font-extrabold tracking-tight text-green-900 sm:text-xl">
+        <span className="text-xl font-black tracking-tight text-green-950 sm:text-2xl">
           {t.businessName}
         </span>
         <LanguageToggle lang={lang} onChange={onChangeLang} />
