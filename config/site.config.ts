@@ -50,7 +50,7 @@ export const SERVICES = [
       en: "Mowing, edging, and blowing off walkways and driveways.",
       es: "Corte, bordeado y limpieza de aceras y entradas.",
     },
-    price: { en: "Starting at $50", es: "Desde $50" },
+    price: { en: "Starting at $55", es: "Desde $55" },
   },
   {
     name: { en: "Edging & Trimming", es: "Bordeado y Recorte" },
@@ -58,7 +58,7 @@ export const SERVICES = [
       en: "Clean edges along walkways, driveways, and flower beds.",
       es: "Bordes limpios en aceras, entradas y jardines.",
     },
-    price: { en: "Starting at $30", es: "Desde $30" },
+    price: { en: "Starting at $35", es: "Desde $35" },
   },
   {
     name: { en: "Weed Control", es: "Control de Maleza" },
@@ -66,7 +66,7 @@ export const SERVICES = [
       en: "Spot treatment to keep weeds out of your lawn and beds.",
       es: "Tratamiento localizado para eliminar la maleza.",
     },
-    price: { en: "Starting at $25", es: "Desde $25" },
+    price: { en: "Starting at $30", es: "Desde $30" },
   },
   {
     name: { en: "Yard Cleanup", es: "Limpieza de Jardín" },
@@ -74,7 +74,7 @@ export const SERVICES = [
       en: "Leaf and debris removal, bagged and hauled away.",
       es: "Recolección de hojas y desechos, embolsado y retirado.",
     },
-    price: { en: "Starting at $85", es: "Desde $85" },
+    price: { en: "Starting at $90", es: "Desde $90" },
   },
 ];
 
