@@ -45,10 +45,10 @@ export const NEIGHBORHOODS = [
 // ---------------------------------------------------------------------------
 export const SERVICES = [
   {
-    name: { en: "Lawn Mowing", es: "Corte de Césped" },
+    name: { en: "Lawn Mowing", es: "Corte de Pasto" },
     description: {
       en: "Mowing, edging, and blowing off walkways and driveways.",
-      es: "Corte, bordeado y limpieza de aceras y entradas.",
+      es: "Corte, bordeado y limpieza de banquetas y entradas.",
     },
     price: { en: "Starting at $55", es: "Desde $55" },
   },
@@ -56,7 +56,7 @@ export const SERVICES = [
     name: { en: "Edging & Trimming", es: "Bordeado y Recorte" },
     description: {
       en: "Clean edges along walkways, driveways, and flower beds.",
-      es: "Bordes limpios en aceras, entradas y jardines.",
+      es: "Bordes limpios en banquetas, entradas y jardines.",
     },
     price: { en: "Starting at $35", es: "Desde $35" },
   },
@@ -72,7 +72,7 @@ export const SERVICES = [
     name: { en: "Yard Cleanup", es: "Limpieza de Jardín" },
     description: {
       en: "Leaf and debris removal, bagged and hauled away.",
-      es: "Recolección de hojas y desechos, embolsado y retirado.",
+      es: "Recolección de hojas y ramas del jardín; los embolsamos y nos los llevamos.",
     },
     price: { en: "Starting at $90", es: "Desde $90" },
   },
@@ -87,7 +87,7 @@ export const SERVICES = [
 export const GALLERY = [
   {
     src: "/images/gallery/photo-1.svg",
-    alt: { en: "Freshly mowed lawn", es: "Césped recién cortado" },
+    alt: { en: "Freshly mowed lawn", es: "Pasto recién cortado" },
   },
   {
     src: "/images/gallery/photo-2.svg",
@@ -99,7 +99,7 @@ export const GALLERY = [
   },
   {
     src: "/images/gallery/photo-4.svg",
-    alt: { en: "Lawn care truck and equipment", es: "Camión y equipo de jardinería" },
+    alt: { en: "Lawn care truck and equipment", es: "Camioneta y equipo de jardinería" },
   },
 ];
 
@@ -134,29 +134,29 @@ export const TEXT = {
   },
   es: {
     businessName: "Alamo Lawn Care",
-    tagline: "Cuidado de césped móvil y confiable en San Antonio",
+    tagline: "Cuidado de pasto confiable, a domicilio, en San Antonio",
 
     callButton: "Llamar",
-    textButton: "Enviar Mensaje",
+    textButton: "Mandar Mensaje",
 
-    heroHeadline: "Cuidado de Césped Confiable en San Antonio",
+    heroHeadline: "Cuidado de Pasto Confiable en San Antonio",
     heroSubheadline:
-      "Corte, bordeado y limpieza para hogares en todo San Antonio. Llame o envíe un mensaje para una cotización gratis.",
+      "Corte, bordeado y limpieza para casas en todo San Antonio. Llame o mande un mensaje para una cotización gratis.",
 
     servicesHeading: "Servicios y Precios",
     servicesNote:
-      "El precio final depende del tamaño del césped — llame o envíe un mensaje para una cotización exacta.",
+      "El precio final depende del tamaño del pasto — llame o mande un mensaje para una cotización exacta.",
 
     galleryHeading: "Nuestro Trabajo",
 
     aboutHeading: "Sobre Nosotros",
     aboutParagraphs: [
-      "Somos un equipo local y móvil de cuidado de céspedes que atiende San Antonio y sus alrededores. Sin oficina, sin complicaciones — vamos a su casa.",
+      "Somos un equipo local que da servicio de jardinería a domicilio en San Antonio y sus alrededores. Sin oficina, sin complicaciones — vamos a su casa.",
       "Llegamos a tiempo, hacemos bien el trabajo y tratamos cada jardín como si fuera nuestro. Llámenos y vea la diferencia.",
     ],
 
     footerAreasHeading: "Áreas Que Atendemos",
-    footerCallLabel: "Llame o envíe un mensaje",
+    footerCallLabel: "Llame o mande un mensaje",
   },
 } as const;
 
